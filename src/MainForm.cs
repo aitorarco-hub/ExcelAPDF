@@ -57,6 +57,8 @@ namespace ExcelAPdf
         {
             SuspendLayout();
             Text = "Excel a PDF";
+            using (Stream icon = Assembly.GetExecutingAssembly().GetManifestResourceStream("app.ico"))
+                Icon = new Icon(icon);
             Font = new Font("Segoe UI", 9f);
             AutoScaleDimensions = new SizeF(96f, 96f);
             AutoScaleMode = AutoScaleMode.Dpi;
